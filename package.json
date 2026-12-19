@@ -48,7 +48,7 @@
   "devDependencies": {
     "@docusaurus/tsconfig": "3.10.2",
     "prettier": "3.10.2",
-    "rimraf": "6.1.4",
+    "rimraf": "6.1.5",
     "typescript": "7.0.2"
   },
   "browserslist": {
